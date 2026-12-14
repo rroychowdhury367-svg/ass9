@@ -1,0 +1,22 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Introduction to React",
+      "author": "Rahul",
+      "content": "React is a popular JavaScript library used for building user interfaces. It allows developers to create reusable components and build fast web applications.",
+      "imageUrl": "",
+      "videoUrl": "",
+      "createdAt": "2026-12-14"
+    },
+    {
+      "id": "2",
+      "title": "Benefits of Web Development",
+      "author": "Admin",
+      "content": "Web development helps create websites and web applications. HTML, CSS, JavaScript and React are important technologies used in modern web development.",
+      "imageUrl": "",
+      "videoUrl": "",
+      "createdAt": "2026-12-14"
+    }
+  ]
+}
